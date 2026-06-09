@@ -1,5 +1,6 @@
 # 项目排除路径
 /aliyun-oss-spring-boot-autoconfigure/target/
+/P5_MavenAdvanced/nexus.zip
 /aliyun-oss-spring-boot-starter/target/
 /P0_MavenAndJunit/target/
 /P1_SpringBoot/target/
