@@ -1,0 +1,27 @@
+spring:
+  application:
+    name: P3_Tlias
+  datasource:
+    url: jdbc:mysql://localhost:3306/tlias_app
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    username: root
+    password: root
+  servlet:
+    multipart:
+      max-file-size: 10MB  # 最大单个文件大小
+      max-request-size: 100MB  # 最大请求大小
+
+mybatis:
+  configuration:
+    log-impl: org.apache.ibatis.logging.stdout.StdOutImpl
+    map-underscore-to-camel-case: true  # 开启驼峰命名
+
+logging:
+  level:
+    org.springframework.jdbc.support.JdbcTransactionManager: debug  # 事务管理日志级别
+
+aliyun:
+  oss:
+    endpoint: https://oss-cn-beijing.aliyuncs.com
+    bucket-name: learn-java-web-zincoid
+    region: cn-beijing

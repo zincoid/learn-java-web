@@ -1,0 +1,2 @@
+0,Zincoid,male,23
+1,Ray,female,18

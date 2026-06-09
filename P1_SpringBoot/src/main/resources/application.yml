@@ -1,0 +1,21 @@
+spring:
+  application:
+    name: P1_SpringBoot
+
+aliyun:
+  oss:
+    endpoint: https://oss-cn-beijing.aliyuncs.com
+    bucket-name: learn-java-web-zincoid
+    region: cn-beijing
+
+## 对象
+#user:
+#  name: "张三"
+#  age: 18
+#  gender: "男"
+
+## 数组
+#hobby:
+#  - football
+#  - basketball
+#  - swimming

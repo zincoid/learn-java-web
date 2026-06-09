@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ExternalStorageConfigurationManager" enabled="true" />
+  <component name="MavenProjectsManager">
+    <option name="originalFiles">
+      <list>
+        <option value="$PROJECT_DIR$/P0_Maven/pom.xml" />
+        <option value="$PROJECT_DIR$/P0_MavenAndJunit/pom.xml" />
+        <option value="$PROJECT_DIR$/P1_SpringBoot/pom.xml" />
+        <option value="$PROJECT_DIR$/P2_SqlAndMyBatis/pom.xml" />
+        <option value="$PROJECT_DIR$/P3_Tlias/pom.xml" />
+        <option value="$PROJECT_DIR$/springboot-aop-quickstart/pom.xml" />
+        <option value="$PROJECT_DIR$/P4_SpringAOP/pom.xml" />
+        <option value="$PROJECT_DIR$/itheima-utils/pom.xml" />
+        <option value="$PROJECT_DIR$/TestUtils/pom.xml" />
+        <option value="$PROJECT_DIR$/test-utils/pom.xml" />
+        <option value="$PROJECT_DIR$/P1_SpringBoot/aliyun-oss-spring-boot-starter/pom.xml" />
+        <option value="$PROJECT_DIR$/aliyun-oss-spring-boot-starter/pom.xml" />
+        <option value="$PROJECT_DIR$/aliyun-oss-spring-boot-autoconfigure/pom.xml" />
+        <option value="$PROJECT_DIR$/P5_MavenAdvanced/pom.xml" />
+        <option value="$PROJECT_DIR$/P5_MavenAdvanced/application/pom.xml" />
+        <option value="$PROJECT_DIR$/P5_MavenAdvanced/utils/pom.xml" />
+      </list>
+    </option>
+    <option name="ignoredFiles">
+      <set>
+        <option value="$PROJECT_DIR$/P1_SpringBoot/aliyun-oss-spring-boot-starter/pom.xml" />
+      </set>
+    </option>
+  </component>
+  <component name="ProjectRootManager" version="2" languageLevel="JDK_25" default="true" project-jdk-name="openjdk-25" project-jdk-type="JavaSDK">
+    <output url="file://$PROJECT_DIR$/out" />
+  </component>
+</project>

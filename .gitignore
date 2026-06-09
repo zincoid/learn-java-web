@@ -1,0 +1,11 @@
+# 项目排除路径
+/aliyun-oss-spring-boot-autoconfigure/target/
+/aliyun-oss-spring-boot-starter/target/
+/P0_MavenAndJunit/target/
+/P1_SpringBoot/target/
+/P2_SqlAndMyBatis/target/
+/P3_Tlias/target/
+/P4_SpringAOP/target/
+/P5_MavenAdvanced/application/target/
+/P5_MavenAdvanced/component/target/
+/test-utils/target/
