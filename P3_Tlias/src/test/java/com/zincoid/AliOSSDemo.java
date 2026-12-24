@@ -6,12 +6,19 @@ import com.aliyun.oss.common.comm.SignVersion;
 import com.aliyun.oss.model.*;
 
 import java.io.ByteArrayInputStream;
-import java.io.File;
 import java.nio.file.Files;
+import java.nio.file.Path;
 
 public class AliOSSDemo {
 
     public static void main(String[] args) throws Exception {
+        if (args.length != 1) {
+            System.out.println("AliOSSDemo <待上传文件路径>");
+            return;
+        }
+
+        byte[] content = Files.readAllBytes(Path.of(args[0]));
+
         // Endpoint以华东1（杭州）为例，其它Region请按实际情况填写。
         String endpoint = "https://oss-cn-beijing.aliyuncs.com";
         // 从环境变量中获取访问凭证。运行本代码示例之前，请确保已设置环境变量OSS_ACCESS_KEY_ID和OSS_ACCESS_KEY_SECRET。
@@ -35,8 +42,6 @@ public class AliOSSDemo {
                 .build();
 
         try {
-            File file = new File("Y:\\Projects\\IntelliJ IDEA\\Learn\\LearnJavaWeb\\P3_Tlias\\bd92ec3c-2c0f-4caa-8dfc-6cb52d1ec28e.jpg");
-            byte[] content = Files.readAllBytes(file.toPath());
             // 创建PutObjectRequest对象。
             PutObjectRequest putObjectRequest = new PutObjectRequest(bucketName, objectName, new ByteArrayInputStream(content));
 

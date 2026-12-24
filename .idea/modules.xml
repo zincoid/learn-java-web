@@ -2,7 +2,7 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
-      <module fileurl="file://$PROJECT_DIR$/LearnJavaWeb.iml" filepath="$PROJECT_DIR$/LearnJavaWeb.iml" />
+      <module fileurl="file://$PROJECT_DIR$/learn-java-web.iml" filepath="$PROJECT_DIR$/learn-java-web.iml" />
     </modules>
   </component>
 </project>

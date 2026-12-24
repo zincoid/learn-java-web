@@ -25,10 +25,13 @@ public class UploadController
     // @PostMapping
     // public Result upload(String name, Integer age, MultipartFile file) throws IOException {
     //     log.info("[UploadController] 上传文件 - name={}, age={}, file={}", name, age, file.getOriginalFilename());
-    //     String savePath = "Y:/Projects/IntelliJ IDEA/Learn/LearnJavaWeb/P3_Tlias";
+    //     File saveDir = new File("uploads").getAbsoluteFile();
+    //     if (!saveDir.isDirectory() && !saveDir.mkdirs()) {
+    //         throw new IOException("无法创建上传目录 " + saveDir);
+    //     }
     //     String extension = file.getOriginalFilename().substring(file.getOriginalFilename().lastIndexOf("."));
     //     String fileName = UUID.randomUUID() + extension;
-    //     file.transferTo(new File(savePath + "/" + fileName));
+    //     file.transferTo(new File(saveDir, fileName));
     //     return Result.success();
     // }
 

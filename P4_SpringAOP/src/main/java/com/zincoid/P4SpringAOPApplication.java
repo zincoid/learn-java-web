@@ -4,10 +4,10 @@ import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-public class P4_SpringAOPApplication {
+public class P4SpringAOPApplication {
 
     public static void main(String[] args) {
-        SpringApplication.run(P4_SpringAOPApplication.class, args);
+        SpringApplication.run(P4SpringAOPApplication.class, args);
     }
 
 }

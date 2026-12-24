@@ -1,11 +1,22 @@
-# 项目排除路径
-/aliyun-oss-spring-boot-autoconfigure/target/
-/aliyun-oss-spring-boot-starter/target/
-/P0_MavenAndJunit/target/
-/P1_SpringBoot/target/
-/P2_SqlAndMyBatis/target/
-/P3_Tlias/target/
-/P4_SpringAOP/target/
-/P5_MavenAdvanced/application/target/
-/P5_MavenAdvanced/component/target/
-/test-utils/target/
+# Maven 和 Java 构建输出
+target/
+/out/
+*.class
+*.log
+
+# IDEA 本机配置
+/.idea/*
+!/.idea/compiler.xml
+!/.idea/encodings.xml
+!/.idea/misc.xml
+!/.idea/modules.xml
+!/.idea/sqldialects.xml
+!/.idea/codeStyles/
+/.idea/codeStyles/*
+!/.idea/codeStyles/*.xml
+*.iml
+!/learn-java-web.iml
+
+# 操作系统文件
+.DS_Store
+Thumbs.db
